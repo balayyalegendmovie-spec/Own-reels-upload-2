@@ -544,5 +544,11 @@
         "error": "Failed to generate a valid story after max retries.",
         "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/Own-reels-upload-2/Own-reels-upload-2/core/pipeline.py\", line 96, in run\n    self._execute_pipeline(theme, current_task)\n  File \"/home/runner/work/Own-reels-upload-2/Own-reels-upload-2/core/pipeline.py\", line 136, in _execute_pipeline\n    raise Exception(\"Failed to generate a valid story after max retries.\")\nException: Failed to generate a valid story after max retries.\n",
         "timestamp": "2026-11-30T10:50:34.821287"
+    },
+    {
+        "task_id": "q_morn_hunger_edge",
+        "error": "Failed to generate a valid story after max retries.",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/Own-reels-upload-2/Own-reels-upload-2/core/pipeline.py\", line 96, in run\n    self._execute_pipeline(theme, current_task)\n  File \"/home/runner/work/Own-reels-upload-2/Own-reels-upload-2/core/pipeline.py\", line 136, in _execute_pipeline\n    raise Exception(\"Failed to generate a valid story after max retries.\")\nException: Failed to generate a valid story after max retries.\n",
+        "timestamp": "2026-12-01T04:30:47.283319"
     }
 ]
