@@ -2410,5 +2410,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_tel_001_morning_discomfort",
+        "topic": "The Voluntary Hardship Habit: Waking up and intentionally tackling immediate discomfort\u2014whether cold water, intense physical movement, or tough study material\u2014to bulletproof your mental grit for the rest of the day.",
+        "emotion": "motivation",
+        "target_audience": "students, competitive exam aspirants, youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_tel_002_evening_forgiveness",
+        "topic": "The Unreceived Apology Release: Going to sleep releasing bitterness toward those who wronged or undermined you without ever saying sorry, realizing closure is an internal decision, not an external negotiation.",
+        "emotion": "emotional",
+        "target_audience": "young adults, professionals dealing with heartbreak or betrayal",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_tel_003_morning_singletask",
+        "topic": "The Mono-Focus Strike: Starting today by ruthlessly declaring war on multitasking, dedicating undivided single-task focus to your highest-leverage goal without glancing at secondary distractions.",
+        "emotion": "motivation",
+        "target_audience": "software engineers, students, entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_tel_004_evening_pastpardon",
+        "topic": "The Lost Years Pardon: Ending your night by shutting down the internal courtroom that condemns you for wasted years or past financial mistakes, choosing peace over perpetual self-punishment.",
+        "emotion": "peace",
+        "target_audience": "professionals in their late 20s and 30s, career switchers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_tel_005_morning_bloodline",
+        "topic": "The Lineage Breaker Resolve: Walking into sunrise with the unbreakable resolve that nobody is coming to rescue you, and you must become the first person in your family's history to build true generational victory.",
+        "emotion": "motivation",
+        "target_audience": "ambitious underdogs, tier-2 and tier-3 town dreamers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
