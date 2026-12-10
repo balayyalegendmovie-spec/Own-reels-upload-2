@@ -2500,5 +2500,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_zero_option_mandate",
+        "topic": "The Zero-Option Morning Mandate: Waking up with your mind completely stripped of back-up plans and escape routes, treating your daily mission not as a casual preference, but as an absolute existential necessity.",
+        "emotion": "motivation",
+        "target_audience": "aspirants, job seekers, and young entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_invisible_roots_grace",
+        "topic": "The Invisible Growth Sanctuary: Going to sleep acknowledging that just because society cannot see your underground roots expanding right now does not mean your breakthrough isn't silently preparing to shatter the surface.",
+        "emotion": "peace",
+        "target_audience": "struggling creators and long-term goal pursuers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_dopamine_lockdown_strike",
+        "topic": "The Dopamine Lockdown Strike: Starting the day by ruthlessly locking away cheap digital validation, social media scrolling, and empty notifications to preserve pure psychological fury for your highest-value objective.",
+        "emotion": "motivation",
+        "target_audience": "students and working professionals battling digital distraction",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_silent_circle_evolution",
+        "topic": "The Silent Evolution Peace: Ending your night realizing that quietly drifting away from old peers who mock your relentless ambition is not betrayal, but the inevitable cost of choosing personal evolution over comfort.",
+        "emotion": "emotional",
+        "target_audience": "young adults outgrowing unproductive peer groups",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_aging_hands_catalyst",
+        "topic": "The Aging Parents Catalyst: Stepping into the sunrise picturing your parents' graying hair and worn-out hands, converting filial love and gratitude into an unstoppable, non-negotiable daily work ethic.",
+        "emotion": "motivation",
+        "target_audience": "middle-class youth and ambitious students fighting for family pride",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
