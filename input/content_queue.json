@@ -2545,5 +2545,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_reel_morn_001",
+        "topic": "The 5-Second Alarm Decapitation: Refusing the snooze button as your day's first victory, recognizing that conquering morning comfort sets an unshakeable precedent for crushing every obstacle before sunset.",
+        "emotion": "motivation",
+        "target_audience": "students and young professionals",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_reel_eve_002",
+        "topic": "The Sacred Redirection Realization: Falling asleep tonight acknowledging that every slammed door, ghosted interview, or dismissed pitch was destiny violently protecting you from settling for mediocrity.",
+        "emotion": "emotional",
+        "target_audience": "job seekers and aspiring entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_reel_morn_003",
+        "topic": "The Deep Work Isolation Protocol: Carving out your first 90 minutes of daylight in complete silence without checking phones, treating deep focused execution as non-negotiable devotion to your future.",
+        "emotion": "motivation",
+        "target_audience": "students and creators",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_reel_eve_004",
+        "topic": "The Comparison Extinguisher: Resting your mind tonight knowing that measuring your messy behind-the-scenes struggle against another person's curated social media highlight reel is self-inflicted poison.",
+        "emotion": "peace",
+        "target_audience": "young adults and college students",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_reel_morn_005",
+        "topic": "The Cold Professional Mindset: Walking into the day refusing to negotiate with temporary moods; amateurs wait for inspiration, while relentless achievers execute with cold discipline regardless of feelings.",
+        "emotion": "motivation",
+        "target_audience": "competitive exam aspirants and professionals",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
