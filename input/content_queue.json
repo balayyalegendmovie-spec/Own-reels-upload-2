@@ -2590,5 +2590,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_borrowed_time_urgency",
+        "topic": "The Borrowed Time Urgency: Waking up with the visceral realization of finite life, instantly destroying procrastination by treating every sunrise as an unrenewable loan from mortality.",
+        "emotion": "motivation",
+        "target_audience": "young adults, aspiring entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_solitary_wilderness_truth",
+        "topic": "The Solitary Wilderness Truth: Ending the night accepting that the hardest phase of transforming your life must be walked alone, finding peace in executing without a cheering crowd.",
+        "emotion": "peace",
+        "target_audience": "students, job seekers, competitive exam aspirants",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_physical_standard_reset",
+        "topic": "The Relentless Physical Standard: Greeting dawn by conquering bodily lethargy first, establishing undisputed command of mind over physical comfort before the world wakes up.",
+        "emotion": "motivation",
+        "target_audience": "professionals, fitness beginners, young men",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_humiliation_alchemist",
+        "topic": "The Humiliation Alchemist: Resting your mind by transmuting past public mockery and family disrespect into pure fuel, refusing petty arguments to let undeniable success speak.",
+        "emotion": "emotional",
+        "target_audience": "underdogs, struggling professionals, youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_dreaded_task_first_strike",
+        "topic": "The Dreaded Task First Strike: Attacking the single most terrifying, uncomfortable task on your desk before 10 AM, shattering resistance and securing total victory before noon.",
+        "emotion": "motivation",
+        "target_audience": "college students, freelancers, corporate employees",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
