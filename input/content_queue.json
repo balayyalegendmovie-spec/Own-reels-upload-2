@@ -2680,5 +2680,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_micro_promise_integrity_01",
+        "topic": "The Micro-Promise Protocol: Waking up with the fierce discipline to keep every tiny, silent promise made to yourself, realizing that unshakable self-confidence is earned by never betraying your own word.",
+        "emotion": "motivation",
+        "target_audience": "students and young professionals",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_outcome_detachment_peace_02",
+        "topic": "The Outcome Detachment Sanctuary: Falling asleep acknowledging you cannot force destiny's exact timeline, finding pure mental peace knowing you held nothing back in today's honest effort.",
+        "emotion": "peace",
+        "target_audience": "competitive exam aspirants and entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_radical_ownership_dawn_03",
+        "topic": "The Anti-Victimhood Awakening: Stepping into dawn violently rejecting every excuse about background, past trauma, or lack of privilege, seizing total radical ownership over your choices today.",
+        "emotion": "motivation",
+        "target_audience": "young adults and job seekers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_grace_of_misunderstood_04",
+        "topic": "The Grace of the Misunderstood: Ending your night making peace with family skepticism and societal doubt, realizing you never owe an explanation of your massive destiny to small minds.",
+        "emotion": "emotional",
+        "target_audience": "creators and ambitious dreamers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_dark_room_standard_05",
+        "topic": "The Dark Room Standard: Attacking the morning treating unseen, unglamorous daily reps with religious precision, knowing legendary champions are forged long before the spotlight turns on.",
+        "emotion": "motivation",
+        "target_audience": "students, athletes, and professionals",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
