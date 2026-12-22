@@ -2725,5 +2725,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_morning_burn_the_ships",
+        "topic": "The Zero-Option Stance: Stepping into the morning burning every mental safety net and backup excuse, forcing your survival instinct to produce relentless, non-negotiable daily execution.",
+        "emotion": "motivation",
+        "target_audience": "young adults, entrepreneurs, career switchers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_evening_answered_prayers",
+        "topic": "The Forgotten Miracle Realization: Resting tonight remembering that the job, freedom, or progress you currently stress over was once the desperate prayer of your younger self, grounding anxiety into deep gratitude.",
+        "emotion": "peace",
+        "target_audience": "working professionals, youth, creators",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_morning_velocity_of_action",
+        "topic": "The Action Over Thinking Directive: Launching into dawn knowing that excessive overthinking breeds paralysis, proving that moving your hands and body immediately obliterates doubt before 8 AM.",
+        "emotion": "motivation",
+        "target_audience": "students, competitive exam aspirants, job seekers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_evening_pruning_season",
+        "topic": "The Solitary Elevation Peace: Sleeping peacefully knowing that shedding certain friendships and old circles isn't loss, but life pruning away connections incompatible with your future self.",
+        "emotion": "emotional",
+        "target_audience": "young professionals, university students, emerging leaders",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_morning_invisible_rival",
+        "topic": "The Invisible Rival Provocation: Greeting the sunrise picturing your hungriest competitor working twice as hard in secret for the exact dream you desire, transforming complacency into razor-sharp urgency.",
+        "emotion": "motivation",
+        "target_audience": "students, athletes, ambitious youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
