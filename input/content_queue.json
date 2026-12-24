@@ -2770,5 +2770,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_dawn_sovereignty_01",
+        "topic": "The Mental Sovereignty Gate: Greeting dawn by strictly locking away phones and dopamine traps for the first 90 minutes, fiercely protecting your mental focus to build your own empire before consuming someone else's noise.",
+        "emotion": "motivation",
+        "target_audience": "students and young professionals",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_self_pardon_sanctuary_02",
+        "topic": "The Unsent Pardon to Yourself: Ending the night gently forgiving your younger, inexperienced self for bad decisions and wasted years, realizing that past failures were the brutal tuition paid to build your present wisdom.",
+        "emotion": "emotional",
+        "target_audience": "young adults and career changers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_monotonous_rep_conquest_03",
+        "topic": "The Boredom Mastery Standard: Attacking the morning with the rare discipline to execute repetitive, unglamorous daily basics without complaining, recognizing that true greatness belongs to those who fall in love with the boring grind.",
+        "emotion": "motivation",
+        "target_audience": "students and aspiring entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_quiet_conviction_peace_04",
+        "topic": "The Armor of Silent Worth: Sleeping peacefully by laying down the exhausting urge to validate your choices to relatives or peers, knowing that quiet self-belief needs no external applause to remain lethal.",
+        "emotion": "peace",
+        "target_audience": "professionals and youth facing family pressure",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_ancestral_debt_fire_05",
+        "topic": "The Parent Sacrifice Fuel: Waking up remembering the calloused hands, silent compromises, and buried dreams of your parents, turning their sacrifices into non-negotiable daily drive to change your family's destiny forever.",
+        "emotion": "motivation",
+        "target_audience": "aspirants and first-generation achievers",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
