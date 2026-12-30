@@ -2860,5 +2860,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_morning_hesitation_crush",
+        "topic": "The Five-Second Threshold: Attacking the sunrise by instantly destroying the first micro-second of hesitation before your brain can negotiate comfort, realizing that champions are separated from the crowd solely by how fast they move from thought to action.",
+        "emotion": "motivation",
+        "target_audience": "students and competitive exam aspirants",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_evening_bamboo_roots",
+        "topic": "The Subterranean Growth Truth: Resting tonight making peace with your invisible progress, remembering that like the Chinese bamboo spending years strengthening deep root systems under pitch black soil, your quiet struggles today are anchoring a massive breakthrough tomorrow.",
+        "emotion": "peace",
+        "target_audience": "entrepreneurs and struggling youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_morning_lion_focus",
+        "topic": "The Lion's Energy Conservation: Rising with the uncompromising rule to never waste predatory energy swatting away street-level flies, keeping your peak focus locked exclusively on the massive generational prey you must conquer before dusk.",
+        "emotion": "motivation",
+        "target_audience": "working professionals and ambitious youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_evening_digital_illusion",
+        "topic": "The Cured Comparison Illusion: Unwinding tonight stripping away the toxic envy bred by digital highlight reels, resting in the quiet realization that public applause rarely reflects private peace, and your only real race is against who you were at dawn.",
+        "emotion": "peace",
+        "target_audience": "young adults and college students",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_morning_phoenix_rebirth",
+        "topic": "The Clean Slate Rebirth: Stepping out of bed declaring yesterday's failures, debts, and missteps legally dead, stepping into the dawn as a resurrected warrior who refuses to let an expired past dictate today's relentless standard of execution.",
+        "emotion": "motivation",
+        "target_audience": "demotivated youths and career rebooters",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
