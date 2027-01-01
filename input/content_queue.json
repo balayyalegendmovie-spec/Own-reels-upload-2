@@ -2905,5 +2905,50 @@
         "language": "telugu",
         "style": "cinematic",
         "status": "completed"
+    },
+    {
+        "id": "q_telugu_dawn_debt_clock",
+        "topic": "Attacking the dawn treating every hour like non-refundable life currency, eliminating morning procrastination knowing wasted time directly delays your family's financial freedom.",
+        "emotion": "motivation",
+        "target_audience": "job seekers, young adults, entrepreneurs",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "completed"
+    },
+    {
+        "id": "q_telugu_night_provider_honor",
+        "topic": "Ending the night honoring the unseen burden of being the family's pillar or eldest child, resting in the quiet realization that your daily sacrifices are breaking generational poverty.",
+        "emotion": "emotional",
+        "target_audience": "eldest siblings, young professionals, family breadwinners",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_telugu_dawn_voluntary_hardship",
+        "topic": "Greeting sunrise by deliberately choosing voluntary discomfort\u2014brutal workouts and total focus\u2014knowing a warrior who conquers self-negotiation before 8 AM cannot be broken by the world.",
+        "emotion": "motivation",
+        "target_audience": "students, fitness enthusiasts, ambitious youth",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_telugu_night_karmic_closure",
+        "topic": "Sleeping in deep tranquility by releasing the exhausting urge for revenge against those who betrayed you, trusting silence and undeniable success to speak on your behalf.",
+        "emotion": "peace",
+        "target_audience": "young adults, individuals recovering from betrayal or setbacks",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
+    },
+    {
+        "id": "q_telugu_dawn_micro_win_domination",
+        "topic": "Stepping into morning destroying the overwhelm of monumental 5-year goals, locking military-grade discipline strictly onto winning the first three uninterrupted hours of the day.",
+        "emotion": "motivation",
+        "target_audience": "competitive exam aspirants, students, solo founders",
+        "language": "telugu",
+        "style": "cinematic",
+        "status": "pending"
     }
 ]
